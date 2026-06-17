@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Casos Pro Bono — NavegaSalud MX</title>
+  <meta name="description" content="Conecta casos de alta complejidad con Fundación Tec y otros programas cuando la cobertura no alcanza." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="data.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body data-page="probono">
+  <div id="site-header"></div>
+  <div class="container"><div class="breadcrumb"><a href="index.html">Inicio</a> / <span>Casos Pro Bono</span></div></div>
+
+  <section>
+    <div class="container">
+      <div class="probono">
+        <div class="probono-top">
+          <div class="section-head" style="margin-bottom:0;">
+            <span class="kicker">Casos Pro Bono</span>
+            <h2>Conecta casos de alta complejidad con apoyo.</h2>
+            <p>Para médicos y pacientes: vincula casos que requieren alta especialidad, o cuando la cobertura no cubre el servicio, con Fundación Tec y otros programas.</p>
+          </div>
+          <div class="partner"><span class="pl">FT</span><span>Con el apoyo de<br /><b style="color:var(--ink-700)">Fundación Tec</b></span></div>
+        </div>
+
+        <div class="hero-cta" style="margin:0 0 28px;">
+          <button class="btn btn-primary" onclick="alert('Prototipo: flujo de envío de caso para médicos (5 pasos).')">Soy médico y quiero enviar un caso</button>
+          <button class="btn btn-ghost" onclick="alert('Prototipo: verificador de elegibilidad para pacientes.')">Soy paciente y quiero saber si soy elegible</button>
+        </div>
+
+        <div class="stepper">
+          <div class="pstep"><div class="dot">1</div><h4>Datos del médico</h4><p>Nombre, cédula, institución, contacto.</p></div>
+          <div class="pstep"><div class="dot">2</div><h4>Datos del paciente</h4><p>Iniciales, edad, sexo, estado, cobertura.</p></div>
+          <div class="pstep"><div class="dot">3</div><h4>Resumen clínico</h4><p>Campos estructurados y archivos.</p></div>
+          <div class="pstep"><div class="dot">4</div><h4>Necesidad específica</h4><p>Cirugía, tratamiento, alta especialidad.</p></div>
+          <div class="pstep"><div class="dot">5</div><h4>Envío</h4><p>Consentimiento informado y seguimiento.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div id="site-footer"></div>
+</body>
+</html>

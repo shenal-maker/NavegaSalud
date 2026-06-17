@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NavegaSalud MX — Navegando el sistema de salud</title>
+  <meta name="description" content="Directorio informativo de hospitales públicos en Nuevo León. Encuentra dónde ir, qué servicios existen, cuánto cuestan y qué apoyos hay. Para pacientes y médicos." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="data.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body data-page="inicio">
+  <div id="site-header"></div>
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">Cobertura inicial: Nuevo León</span>
+        <h1>Encuentra la atención adecuada en el sistema de salud.</h1>
+        <p class="sub">Un solo lugar para saber a qué hospital público acudir, qué servicios ofrece, a quién atiende y cuánto cuesta. Comenzamos con hospitales generales de Nuevo León.</p>
+        <div class="hero-cta">
+          <a href="paciente.html" class="btn btn-amber">Soy Paciente</a>
+          <a href="medico.html" class="btn btn-amber">Soy Médico</a>
+          <a href="directorio.html" class="btn btn-ghost" style="background:transparent;color:#fff;border-color:rgba(255,255,255,.6)">Ver directorio de hospitales</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="hc-head">Hospitales públicos en el directorio</div>
+        <div class="hc-body">
+          <div class="mini-row"><div><div class="name">Hospital Universitario Dr. José E. González</div><div class="meta">UANL · 3er nivel · Monterrey</div></div><span class="pill pill-teal">UANL</span></div>
+          <div class="mini-row"><div><div class="name">Hospital de Cardiología No. 34</div><div class="meta">IMSS · Alta especialidad · Monterrey</div></div><span class="pill pill-green">IMSS</span></div>
+          <div class="mini-row"><div><div class="name">Hospital Regional Materno Infantil</div><div class="meta">SSA · Materno-infantil · Guadalupe</div></div><span class="pill pill-amber">SSA</span></div>
+          <div class="mini-row"><div><div class="name">Hospital Metropolitano Dr. B. Sepúlveda</div><div class="meta">SSA · 2do nivel · San Nicolás</div></div><span class="pill pill-amber">SSA</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Qué es NavegaSalud MX</span>
+        <h2>Un directorio público, claro y verificable.</h2>
+        <p>Reunimos en un mismo lugar la información que hoy está dispersa entre instituciones, para que pacientes y médicos encuentren la atención que necesitan.</p>
+      </div>
+      <div class="modules">
+        <a class="module" href="directorio.html">
+          <h3>Directorio de Hospitales</h3>
+          <p>Hospitales públicos de Nuevo León por institución, nivel de atención, municipio y especialidad.</p>
+          <span class="link">Explorar el directorio →</span>
+        </a>
+        <a class="module" href="guias.html">
+          <h3>Guías de Referencia</h3>
+          <p>Cómo funciona la referencia y contra-referencia en IMSS, ISSSTE, SSA, PEMEX y SEDENA.</p>
+          <span class="link">Ver guías →</span>
+        </a>
+        <a class="module" href="probono.html">
+          <h3>Casos Pro Bono</h3>
+          <p>Apoyo para casos de alta complejidad cuando la cobertura no alcanza, con Fundación Tec.</p>
+          <span class="link">Conocer el portal →</span>
+        </a>
+        <a class="module" href="medico.html">
+          <h3>Herramientas para médicos</h3>
+          <p>Soporte para decidir a dónde referir a un paciente según diagnóstico, urgencia y cobertura.</p>
+          <span class="link">Ir a herramientas →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Cómo funciona</span>
+        <h2>La información la declara cada unidad.</h2>
+        <p>Cada hospital completa un formulario oficial; nosotros lo organizamos y publicamos. Así la información es trazable a su fuente.</p>
+      </div>
+      <div class="how-grid">
+        <div class="how-step"><div class="hn">1</div><h4>La unidad responde</h4><p>El hospital llena el Formulario de Información Pública: servicios, horarios, especialidades, costos y requisitos.</p></div>
+        <div class="how-step"><div class="hn">2</div><h4>Se publica el registro</h4><p>La información se integra al directorio con la fecha de actualización declarada por la unidad.</p></div>
+        <div class="how-step"><div class="hn">3</div><h4>Pacientes y médicos consultan</h4><p>Cualquier persona encuentra a dónde acudir; los médicos consultan opciones de referencia.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Cobertura y fases</span>
+        <h2>Empezamos en Nuevo León; el objetivo es nacional.</h2>
+      </div>
+      <div class="roadmap">
+        <div class="phase current"><div class="ph">Fase 1 <span class="now">En curso</span></div><h4>Hospitales generales N.L.</h4><ul><li>Directorio base</li><li>IMSS, ISSSTE, SSA, UANL y más</li><li>Datos por formulario</li></ul></div>
+        <div class="phase"><div class="ph">Fase 2</div><h4>Clínicas y 1er nivel</h4><ul><li>Centros de salud</li><li>UNEME, CAPASITS, CARA</li></ul></div>
+        <div class="phase"><div class="ph">Fase 3</div><h4>Herramientas clínicas</h4><ul><li>Guías de referencia</li><li>"¿Dónde envío al paciente?"</li></ul></div>
+        <div class="phase"><div class="ph">Fase 4</div><h4>Casos Pro Bono</h4><ul><li>Fundación Tec</li><li>Portal de casos</li></ul></div>
+        <div class="phase"><div class="ph">Fase 5</div><h4>Expansión nacional</h4><ul><li>Otros estados</li><li>Alianzas e instituciones</li></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h3>¿Es usted una unidad de salud?</h3>
+          <p>Comparta la información pública de su hospital para que pacientes y médicos lo encuentren. Toma de 5 a 10 minutos.</p>
+        </div>
+        <a class="btn btn-amber" href="https://docs.google.com/forms/d/1fzJJDHDL-rQajmecQSmXX8bwG3F6bt-3TFfYP8zcy-g/viewform" target="_blank" rel="noopener">Completar el formulario</a>
+      </div>
+    </div>
+  </section>
+
+  <div id="site-footer"></div>
+</body>
+</html>

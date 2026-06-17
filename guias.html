@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Guías de Referencia — NavegaSalud MX</title>
+  <meta name="description" content="Rutas de referencia y contra-referencia paso a paso por institución: IMSS, ISSSTE, SSA, PEMEX y SEDENA." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="data.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body data-page="guias">
+  <div id="site-header"></div>
+  <div class="container"><div class="breadcrumb"><a href="index.html">Inicio</a> / <span>Guías de Referencia</span></div></div>
+
+  <section>
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Guías de Referencia</span>
+        <h2>Cómo funciona la referencia, paso a paso.</h2>
+        <p>Rutas por institución: primer contacto, referencia, atención, contra-referencia, documentos y cuándo acudir a urgencias.</p>
+      </div>
+
+      <div class="tabs" id="guideTabs">
+        <button class="tab active" data-g="IMSS">IMSS</button>
+        <button class="tab" data-g="ISSSTE">ISSSTE</button>
+        <button class="tab" data-g="SSA">Secretaría de Salud</button>
+        <button class="tab" data-g="PEMEX">PEMEX</button>
+        <button class="tab" data-g="SEDENA">SEDENA</button>
+      </div>
+      <div class="flow" id="flowSteps"></div>
+      <div class="flow-meta" id="flowMeta"></div>
+
+      <p class="source-note" style="margin-top:20px;">Las guías describen el flujo general de cada institución. Los tiempos son aproximados y pueden variar por unidad y disponibilidad.</p>
+    </div>
+  </section>
+
+  <div id="site-footer"></div>
+</body>
+</html>

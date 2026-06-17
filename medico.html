@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Soy Médico — NavegaSalud MX</title>
+  <meta name="description" content="Herramientas de referencia para médicos: a dónde enviar a un paciente, búsqueda de servicios, guías de referencia y casos pro bono en Nuevo León." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="data.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body data-page="medico">
+  <div id="site-header"></div>
+  <div class="container"><div class="breadcrumb"><a href="index.html">Inicio</a> / <span>Soy Médico</span></div></div>
+
+  <section>
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Soy Médico</span>
+        <h2>Herramientas de referencia y derivación.</h2>
+        <p>Decida a dónde enviar a sus pacientes entre los hospitales públicos de Nuevo León, consulte las rutas de referencia y envíe casos de alta complejidad.</p>
+      </div>
+      <div class="modules">
+        <a class="module" href="#derivar"><h3>¿Dónde puedo enviar a este paciente?</h3><p>Lista de hospitales según tipo de necesidad, urgencia y cobertura, con los pasos de referencia.</p><span class="link">Usar la herramienta ↓</span></a>
+        <a class="module" href="directorio.html"><h3>Buscador de servicios</h3><p>Encuentre qué unidades atienden una especialidad, su nivel y municipio.</p><span class="link">Ir al directorio →</span></a>
+        <a class="module" href="guias.html"><h3>Guías de referencia</h3><p>Referencia y contra-referencia en IMSS, ISSSTE, SSA, PEMEX y SEDENA.</p><span class="link">Ver guías →</span></a>
+        <a class="module" href="probono.html"><h3>Portal de Casos Pro Bono</h3><p>Envíe casos de alta complejidad a Fundación Tec y dé seguimiento.</p><span class="link">Enviar un caso →</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="derivar">
+    <div class="container">
+      <div class="tool">
+        <div class="section-head">
+          <span class="kicker">Soporte de decisión</span>
+          <h2>¿Dónde puedo enviar a este paciente?</h2>
+          <p>Seleccione el caso y obtenga una lista de hospitales públicos de Nuevo León, priorizando la cobertura del paciente.</p>
+        </div>
+        <div class="tool-grid">
+          <div class="form-card">
+            <div class="field"><label>Tipo de necesidad / diagnóstico</label><select id="dx"></select></div>
+            <div class="field"><label>Urgencia</label><select id="urg"><option>Urgencia inmediata</option><option>Prioritaria (24–72 h)</option><option>Programable</option></select></div>
+            <div class="field"><label>Cobertura del paciente</label><select id="cov"><option>IMSS</option><option>ISSSTE</option><option>SSA</option><option>UANL</option><option>PEMEX</option><option>SEDENA</option><option>Municipal</option></select></div>
+            <button class="btn btn-amber" style="width:100%;" onclick="runDerivar()">Generar opciones</button>
+          </div>
+          <div class="results" id="derivarResults">
+            <div class="empty" style="height:380px;">Seleccione el tipo de necesidad y presione <b>Generar opciones</b> para ver hospitales y pasos de referencia.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div id="site-footer"></div>
+</body>
+</html>

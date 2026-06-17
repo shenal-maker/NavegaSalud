@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Directorio de Hospitales — NavegaSalud MX</title>
+  <meta name="description" content="Directorio de hospitales públicos de Nuevo León: IMSS, ISSSTE, SSA, UANL, PEMEX, SEDENA, municipales y más. Filtra por institución, nivel y municipio." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="data.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body data-page="directorio">
+  <div id="site-header"></div>
+  <div class="container"><div class="breadcrumb"><a href="index.html">Inicio</a> / <span>Directorio de Hospitales</span></div></div>
+
+  <section>
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Directorio de Hospitales · Nuevo León</span>
+        <h2>Hospitales públicos generales de Nuevo León.</h2>
+        <p>Estamos recopilando la información directamente de cada unidad mediante el Formulario de Información Pública. Los campos marcados como <i>pendientes</i> se completan conforme las unidades responden.</p>
+      </div>
+
+      <div class="search-wrap" id="directorio-filters"></div>
+      <div class="dir-count" id="dir-count"></div>
+      <div class="dir-list" id="directorio-list"></div>
+    </div>
+  </section>
+
+  <!-- modal de detalle -->
+  <div class="modal" id="detail-modal" onclick="if(event.target===this)closeDetail()">
+    <div class="modal-inner">
+      <div class="modal-bar"><button class="modal-x" onclick="closeDetail()" aria-label="Cerrar">&times;</button></div>
+      <div id="detail-body"></div>
+    </div>
+  </div>
+
+  <div id="site-footer"></div>
+</body>
+</html>

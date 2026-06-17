@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Soy Paciente — NavegaSalud MX</title>
+  <meta name="description" content="Dinos tu cobertura, ubicación y qué necesitas, y te orientamos sobre a qué hospital público de Nuevo León acudir." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="data.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body data-page="paciente">
+  <div id="site-header"></div>
+  <div class="container"><div class="breadcrumb"><a href="index.html">Inicio</a> / <span>Soy Paciente</span></div></div>
+
+  <section>
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Soy Paciente</span>
+        <h2>Dinos qué necesitas y dónde estás.</h2>
+        <p>Te orientamos sobre los hospitales públicos adecuados según tu cobertura, tu municipio y el tipo de atención que buscas. Las urgencias se atienden en cualquier hospital, sin importar tu derechohabiencia.</p>
+      </div>
+
+      <div class="patient">
+        <div class="onboard-grid">
+          <div class="onboard-col">
+            <label class="section-label">1. Tipo de cobertura</label>
+            <div class="coverage-grid" id="coverage">
+              <div class="cov-opt">IMSS</div>
+              <div class="cov-opt">ISSSTE</div>
+              <div class="cov-opt">SSA / Sin seguridad social</div>
+              <div class="cov-opt">PEMEX</div>
+              <div class="cov-opt">SEDENA</div>
+              <div class="cov-opt">UANL</div>
+              <div class="cov-opt">Otra</div>
+              <div class="cov-opt">No sé</div>
+            </div>
+            <div class="field field-light" style="margin-top:16px;">
+              <label>2. Municipio</label>
+              <input type="text" placeholder="Ej. Monterrey, Guadalupe, Linares…" />
+            </div>
+          </div>
+          <div class="onboard-col">
+            <label class="section-label">3. ¿Qué necesitas?</label>
+            <div class="need-grid" id="needs">
+              <div class="need-btn">Consulta general</div>
+              <div class="need-btn">Especialista</div>
+              <div class="need-btn">Estudios (lab / imagen)</div>
+              <div class="need-btn">Cirugía</div>
+              <div class="need-btn">Urgencias</div>
+              <div class="need-btn">Salud mental</div>
+              <div class="need-btn">Embarazo y parto</div>
+              <div class="need-btn">Adicciones</div>
+              <div class="need-btn">Pediatría</div>
+              <div class="need-btn">Cardiología</div>
+            </div>
+            <div class="field field-light" style="margin-top:16px;">
+              <label>Opcional — describe tu situación</label>
+              <textarea placeholder="Ej. Tengo una cita de control de embarazo y no sé a qué hospital me corresponde…"></textarea>
+            </div>
+            <a class="btn btn-primary" href="directorio.html" style="margin-top:4px;">Ver hospitales que coinciden →</a>
+          </div>
+        </div>
+      </div>
+
+      <p class="source-note" style="margin-top:18px;">En esta versión, el botón te lleva al Directorio de Hospitales. El filtrado automático por perfil del paciente forma parte de las herramientas planeadas (Fase 4).</p>
+    </div>
+  </section>
+
+  <div id="site-footer"></div>
+</body>
+</html>
