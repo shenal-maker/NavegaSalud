@@ -288,6 +288,15 @@ footer a:hover { color: #fff; }
 .match-yes { color: var(--green-700); font-weight: 700; }
 .match-alt { color: var(--ink-500); }
 
+/* ---------- Mapa ---------- */
+#hospital-map { height: 440px; width: 100%; border: 1px solid var(--line); border-radius: var(--radius); margin: 16px 0 8px; position: relative; z-index: 1; }
+.map-pin { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; background: var(--navy-700); color: #fff; font-weight: 800; font-size: .9rem; border: 2px solid #fff; box-shadow: 0 1px 5px rgba(0,0,0,.4); font-family: "Source Sans 3", sans-serif; }
+.map-pop b { font-family: "Lora", serif; color: var(--navy-700); font-size: 1rem; }
+.map-pop-n { font-size: .8rem; color: var(--ink-500); margin: 2px 0 6px; }
+.map-pop ul { margin: 0; padding-left: 16px; }
+.map-pop li { margin-bottom: 7px; font-size: .86rem; }
+.map-pop-meta { font-size: .78rem; color: var(--ink-500); }
+
 /* ---------- Detalle (modal) ---------- */
 .modal { position: fixed; inset: 0; background: rgba(20,30,45,.55); display: none; z-index: 100; padding: 24px; overflow: auto; }
 .modal.open { display: block; }

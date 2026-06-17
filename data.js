@@ -64,6 +64,25 @@ const HOSPITALS = [
   { id: 34, nombre: "CIJ — Unidad de Hospitalización Nuevo León",       institucion: "CIJ",      nivel: "Psiquiátrico",      municipio: "Monterrey",            enfoque: "Adicciones", estatus: "pendiente" }
 ];
 
+/* Coordenadas reales del centro de cada municipio (cabecera municipal).
+   El mapa agrupa a nivel municipio porque ése es el dato que recopila el
+   formulario; no se muestran ubicaciones exactas que no han sido confirmadas. */
+const MUNI_COORDS = {
+  "Monterrey":              [25.6866, -100.3161],
+  "Guadalupe":              [25.6775, -100.2597],
+  "San Nicolás de los Garza":[25.7417, -100.3026],
+  "Apodaca":                [25.7817, -100.1886],
+  "Santa Catarina":         [25.6732, -100.4584],
+  "Juárez":                 [25.6453, -100.0953],
+  "Cadereyta Jiménez":      [25.5897, -99.9894],
+  "Cerralvo":               [26.0889, -99.6139],
+  "Doctor Arroyo":          [23.6722, -100.1797],
+  "Galeana":                [24.8267, -100.0739],
+  "Linares":                [24.8581, -99.5674],
+  "Montemorelos":           [25.1875, -99.8269],
+  "Sabinas Hidalgo":        [26.5050, -100.1822]
+};
+
 /* Lista de municipios presentes, para el filtro */
 const MUNICIPIOS = [...new Set(HOSPITALS.map(h => h.municipio))].sort((a, b) => a.localeCompare(b, "es"));
 

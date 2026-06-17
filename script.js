@@ -165,6 +165,8 @@ function renderDirectory() {
   const countEl = document.getElementById("dir-count");
   if (countEl) countEl.textContent = `${results.length} de ${HOSPITALS.length} unidades`;
 
+  updateMap(results);
+
   if (!results.length) {
     listEl.innerHTML = `<div class="empty" style="height:200px">No hay unidades que coincidan con los filtros.</div>`;
     return;
@@ -189,6 +191,36 @@ function renderDirectory() {
       </div>
     </article>`;
   }).join("");
+}
+
+/* ---------- Mapa (Leaflet, nivel municipio) ---------- */
+let MAP = null, MAP_LAYER = null;
+function initMap() {
+  const el = document.getElementById("hospital-map");
+  if (!el || typeof L === "undefined") return;
+  MAP = L.map(el, { scrollWheelZoom: false }).setView([25.4, -100.0], 7);
+  L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
+    attribution: "&copy; OpenStreetMap", maxZoom: 18
+  }).addTo(MAP);
+  MAP_LAYER = L.layerGroup().addTo(MAP);
+}
+function updateMap(results) {
+  if (!MAP || !MAP_LAYER) return;
+  MAP_LAYER.clearLayers();
+  const groups = {};
+  results.forEach(h => { (groups[h.municipio] = groups[h.municipio] || []).push(h); });
+  const bounds = [];
+  Object.keys(groups).forEach(muni => {
+    const c = MUNI_COORDS[muni]; if (!c) return;
+    const list = groups[muni];
+    const icon = L.divIcon({ className: "map-pin-wrap", html: `<span class="map-pin">${list.length}</span>`, iconSize: [32, 32], iconAnchor: [16, 16] });
+    const popup = `<div class="map-pop"><b>${muni}, N.L.</b><div class="map-pop-n">${list.length} unidad(es) en el directorio</div><ul>` +
+      list.map(h => `<li><a href="#" onclick="openDetail(${h.id});return false;">${h.nombre}</a><div class="map-pop-meta">${h.institucion} · ${h.nivel}</div></li>`).join("") +
+      `</ul></div>`;
+    L.marker(c, { icon }).addTo(MAP_LAYER).bindPopup(popup, { maxWidth: 300 });
+    bounds.push(c);
+  });
+  if (bounds.length) MAP.fitBounds(bounds, { padding: [45, 45], maxZoom: 11 });
 }
 
 const PENDING = `<span class="pending">Pendiente de confirmación por la unidad</span>`;
@@ -378,6 +410,7 @@ function initGuides() {
 
 /* ---------- arranque ---------- */
 buildChrome();
+initMap();
 renderDirectory();
 initDecisionTool();
 initPatient();
